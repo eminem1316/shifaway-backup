@@ -1,8 +1,10 @@
-import { Link, useParams } from 'react-router-dom'
+import { useParams } from 'react-router-dom'
+import LocaleLink from '../components/LocaleLink'
 import { Award, ChevronRight, Building, Hotel, Quote } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { PartnerDetailPage } from '../components/DetailPages'
-import { liveDetails } from '../data/liveDetails'
+import { getLiveDetails } from '../data/getLiveDetails'
+import { useLocale } from '../i18n/useLocale'
 
 const medicalPartners = [
   {
@@ -39,13 +41,13 @@ const medicalPartners = [
     name: 'IVF Access',
     key: 'ivfAccess',
     path: '/partners/ivf-access',
-    logo: '/images/partners/ivf-access.png',
+    logo: '/images/partners/ivf-access.svg',
   },
   {
     name: 'Shishu IVF',
     key: 'shishuIvf',
     path: '/partners/shishu-ivf',
-    logo: '/images/partners/shishu-ivf.png',
+    logo: '/images/partners/shishu-ivf.svg',
   },
 ]
 
@@ -56,16 +58,18 @@ const hotelPartners = [
   { name: 'ITC Gardenia', key: 'itc', path: '/partners/itc-gardenia', logo: '/images/partners/itc-gardenia.svg' },
   { name: 'The Ritz-Carlton', key: 'ritz', path: '/partners/the-ritz-carlton', logo: '/images/partners/the-ritz-carlton.png' },
   { name: 'Conrad Bengaluru', key: 'conrad', path: '/partners/conrad-bengaluru', logo: '/images/partners/conrad-bengaluru.png' },
-  { name: 'Shathayu Retreat', key: 'shathayu', path: '/partners/shathayu-retreat', logo: '/images/partners/shathayu-retreat.png' },
-  { name: 'Ayurvedagram', key: 'ayurvedagram', path: '/partners/ayurvedagram', logo: '/images/partners/ayurvedagram.png' },
-  { name: 'Lemon Tree Hotels', key: 'lemonTree', path: '/partners/lemon-tree-hotels', logo: '/images/partners/lemon-tree-hotels.png' },
-  { name: 'Four Seasons Hotels', key: 'fourSeasons', path: '/partners/four-seasons-hotels', logo: '/images/partners/four-seasons-hotels.png' },
+  { name: 'Shathayu Retreat', key: 'shathayu', path: '/partners/shathayu-retreat', logo: '/images/partners/shathayu-retreat.svg' },
+  { name: 'Ayurvedagram', key: 'ayurvedagram', path: '/partners/ayurvedagram', logo: '/images/partners/ayurvedagram.svg' },
+  { name: 'Lemon Tree Hotels', key: 'lemonTree', path: '/partners/lemon-tree-hotels', logo: '/images/partners/lemon-tree-hotels.svg' },
+  { name: 'Four Seasons Hotels', key: 'fourSeasons', path: '/partners/four-seasons-hotels', logo: '/images/partners/four-seasons-hotels.svg' },
 ]
 
 export default function Partners() {
   const { t } = useTranslation()
   const { slug } = useParams()
-  const detail = slug ? liveDetails.partnerDetails[slug as keyof typeof liveDetails.partnerDetails] : undefined
+  const lang = useLocale()
+  const details = getLiveDetails(lang)
+  const detail = slug ? details.partnerDetails[slug as keyof typeof details.partnerDetails] : undefined
 
   if (detail) {
     return <PartnerDetailPage detail={detail} backTo="/partners" />
@@ -104,7 +108,7 @@ export default function Partners() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {medicalPartners.map((p) => (
-              <Link key={p.name} to={p.path} className="bg-white rounded-2xl border border-[#D6D6D6]/50 p-6 hover:shadow-xl transition-all group">
+              <LocaleLink key={p.name} to={p.path} className="bg-white rounded-2xl border border-[#D6D6D6]/50 p-6 hover:shadow-xl transition-all group">
                 <div className="relative w-20 h-20 bg-[#F5F5F5] rounded-xl flex items-center justify-center mb-4 border border-[#D6D6D6]/50 p-2">
                   <Building size={28} className="text-[#E0B04B]" />
                   <img
@@ -128,7 +132,7 @@ export default function Partners() {
                   <Quote size={14} className="text-[#E0B04B] shrink-0 mt-0.5" />
                   <p>{t(`partners.medical.${p.key}.quote`)}</p>
                 </div>
-              </Link>
+              </LocaleLink>
             ))}
           </div>
         </div>
@@ -149,7 +153,7 @@ export default function Partners() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
             {hotelPartners.map((h) => (
-              <Link key={h.name} to={h.path} className="bg-white rounded-xl p-5 border border-[#D6D6D6]/50 hover:shadow-lg transition-shadow">
+              <LocaleLink key={h.name} to={h.path} className="bg-white rounded-xl p-5 border border-[#D6D6D6]/50 hover:shadow-lg transition-shadow">
                 <div className="relative w-14 h-14 bg-[#071B4A]/5 rounded-lg flex items-center justify-center mb-3 p-2">
                   <Hotel size={20} className="text-[#E0B04B]" />
                   <img
@@ -164,7 +168,7 @@ export default function Partners() {
                 <h3 className="font-bold text-[#071B4A] text-sm">{h.name}</h3>
                 <p className="text-[#E0B04B] text-xs font-medium mb-2">{t(`partners.hotels.${h.key}.tag`)}</p>
                 <p className="text-[#06122F]/60 text-xs">{t(`partners.hotels.${h.key}.desc`)}</p>
-              </Link>
+              </LocaleLink>
             ))}
           </div>
         </div>
@@ -172,9 +176,9 @@ export default function Partners() {
 
       {/* CTA */}
       <section className="py-16 bg-[#071B4A] text-center">
-        <Link to="/contact" className="inline-flex items-center gap-2 bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors">
+        <LocaleLink to="/contact" className="inline-flex items-center gap-2 bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors">
           {t('common.planYourJourney')} <ChevronRight size={16} className="rtl:rotate-180" />
-        </Link>
+        </LocaleLink>
       </section>
     </div>
   )

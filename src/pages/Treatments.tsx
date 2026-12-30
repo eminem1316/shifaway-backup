@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import LocaleLink from '../components/LocaleLink'
 import { Award, ChevronRight, Microscope, Brain, Baby, HeartPulse, Ribbon, Bone, Scissors, Eye, Stethoscope, Smile, Syringe, Activity } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
@@ -6,79 +6,79 @@ const treatments = [
   {
     icon: Microscope,
     key: 'stemCellTherapy',
-    img: '/images/partners/Stem%20Cell.jpeg',
+    img: '/images/treatments/stem-cell-therapy-bengaluru-india.webp',
     path: '/treatments/stem-cell-therapy',
   },
   {
     icon: Brain,
     key: 'neurology',
-    img: '/images/partners/Nurologo.jpeg',
+    img: '/images/treatments/neurology-treatment-bengaluru-india.webp',
     path: '/treatments/neurology',
   },
   {
     icon: Baby,
     key: 'infertility',
-    img: '/images/partners/iNFERTILITY%20.jpeg',
+    img: '/images/treatments/infertility-treatment-bengaluru-india.webp',
     path: '/treatments/infertility',
   },
   {
     icon: HeartPulse,
     key: 'cardiacCare',
-    img: '/images/partners/Heart.jpeg',
+    img: '/images/treatments/cardiac-treatment-bengaluru-india.webp',
     path: '/treatments/cardiac-care',
   },
   {
     icon: Ribbon,
     key: 'oncology',
-    img: '/images/partners/tUMOR.jpeg',
+    img: '/images/treatments/oncology-treatment-bengaluru-india.webp',
     path: '/treatments/oncology',
   },
   {
     icon: Bone,
     key: 'orthopedics',
-    img: '/images/partners/Ortho.jpeg',
+    img: '/images/treatments/orthopedic-treatment-bengaluru-india.webp',
     path: '/treatments/orthopedics',
   },
   {
     icon: Activity,
     key: 'neuroSurgery',
-    img: '/images/partners/Neuro%20Surgery.jpeg',
+    img: '/images/treatments/neurosurgery-treatment-bengaluru-india.webp',
     path: '/treatments/neuro-surgery',
   },
   {
     icon: Syringe,
     key: 'maternityIvf',
-    img: '/images/partners/Maternity%20IVF.jpeg',
+    img: '/images/treatments/ivf-maternity-treatment-bengaluru-india.webp',
     path: '/treatments/maternity-ivf',
   },
   {
     icon: Eye,
     key: 'ophthalmology',
-    img: '/images/partners/Opthmology.jpeg',
+    img: '/images/treatments/ophthalmology-treatment-bengaluru-india.webp',
     path: '/treatments/ophthalmology',
   },
   {
     icon: Scissors,
     key: 'cosmeticSurgery',
-    img: '/images/partners/Cosmetic%20Surgery.jpeg',
+    img: '/images/treatments/cosmetic-surgery-bengaluru-india.webp',
     path: '/treatments/cosmetic-surgery',
   },
   {
     icon: Smile,
     key: 'dentalCare',
-    img: '/images/partners/Dental%20Care.jpeg',
+    img: '/images/treatments/dental-treatment-bengaluru-india.webp',
     path: '/treatments/dental-care',
   },
   {
     icon: Stethoscope,
     key: 'organTransplant',
-    img: '/images/partners/Organ%20Transplant.jpeg',
+    img: '/images/treatments/organ-transplant-bengaluru-india.webp',
     path: '/treatments/organ-transplant',
   },
   {
     icon: Activity,
     key: 'bariatricSurgery',
-    img: '/images/partners/Bariatric%20Surgery.jpeg',
+    img: '/images/treatments/bariatric-surgery-bengaluru-india.webp',
     path: '/treatments/bariatric-surgery',
   },
 ]
@@ -109,11 +109,13 @@ export default function Treatments() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {treatments.map((treatment) => (
-              <Link key={treatment.key} to={treatment.path} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-[#D6D6D6]/50">
+              <LocaleLink key={treatment.key} to={treatment.path} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-[#D6D6D6]/50">
                 <div className="h-48 overflow-hidden bg-[#D6D6D6]">
                   <img
                     src={treatment.img}
-                    alt={t(`treatments.items.${treatment.key}.title`)}
+                    alt={`${t(`treatments.items.${treatment.key}.title`)} coordination for international patients in Bengaluru`}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     onError={(e) => { (e.target as HTMLImageElement).src = `https://placehold.co/600x400/071B4A/E0B04B/png?text=${encodeURIComponent(t(`treatments.items.${treatment.key}.title`))}` }}
                   />
@@ -128,7 +130,7 @@ export default function Treatments() {
                     {t('common.inquireNow')} <ChevronRight size={14} className="rtl:rotate-180" />
                   </span>
                 </div>
-              </Link>
+              </LocaleLink>
             ))}
           </div>
         </div>

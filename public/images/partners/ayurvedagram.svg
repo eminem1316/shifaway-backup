@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Ayurvedagram">
+  <rect width="160" height="160" rx="28" fill="#071B4A"/>
+  <path d="M80 36c8 18 8 30 0 46-8-16-8-28 0-46z" fill="#E0B04B"/>
+  <path d="M50 78c18 4 28 16 30 34-20-4-32-16-30-34z" fill="#E0B04B"/>
+  <path d="M110 78c-18 4-28 16-30 34 20-4 32-16 30-34z" fill="#E0B04B"/>
+  <text x="80" y="136" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">AYURVEDAGRAM</text>
+</svg>

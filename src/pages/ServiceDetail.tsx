@@ -1,14 +1,18 @@
 import { Navigate, useParams } from 'react-router-dom'
 import { CareDetailPage } from '../components/DetailPages'
-import { liveDetails } from '../data/liveDetails'
+import { getLiveDetails } from '../data/getLiveDetails'
 import { serviceImages } from '../data/serviceImages'
+import { localePath } from '../i18n/locale'
+import { useLocale } from '../i18n/useLocale'
 
 export default function ServiceDetail() {
   const { slug } = useParams()
-  const detail = slug ? liveDetails.serviceDetails[slug as keyof typeof liveDetails.serviceDetails] : undefined
+  const lang = useLocale()
+  const details = getLiveDetails(lang)
+  const detail = slug ? details.serviceDetails[slug as keyof typeof details.serviceDetails] : undefined
 
   if (!detail) {
-    return <Navigate to="/services" replace />
+    return <Navigate to={localePath(lang, '/services')} replace />
   }
 
   return (

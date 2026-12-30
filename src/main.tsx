@@ -1,4 +1,5 @@
 import './index.css'
+import { detectPreferredLanguage, localePath, stripLocale } from './i18n/locale'
 
 const rootElement = document.getElementById('root')
 let appStarted = false
@@ -8,8 +9,28 @@ type WindowWithIdleCallback = Window &
     requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number
   }
 
+function migrateLegacyHashUrl() {
+  const { hash, pathname, search } = window.location
+
+  if (!hash.startsWith('#/')) {
+    return false
+  }
+
+  const lang = detectPreferredLanguage()
+  const legacyPath = hash.slice(1) || '/'
+  const target = `${localePath(lang, legacyPath)}${search}`
+
+  if (`${pathname}${hash}` !== target) {
+    window.location.replace(target)
+    return true
+  }
+
+  return false
+}
+
 function shouldStartImmediately() {
-  return Boolean(window.location.hash && window.location.hash !== '#/' && window.location.hash !== '#')
+  const { path, lang } = stripLocale(window.location.pathname)
+  return Boolean(lang && path !== '/')
 }
 
 async function startApp() {
@@ -31,27 +52,33 @@ async function startApp() {
   createRoot(rootElement).render(createElement(StrictMode, null, createElement(App)))
 }
 
-if (shouldStartImmediately()) {
-  void startApp()
-} else {
-  const browserWindow = window as WindowWithIdleCallback
-  const startFromLink = (event: MouseEvent) => {
-    const target = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href^="#/"]') : null
+if (!migrateLegacyHashUrl()) {
+  if (shouldStartImmediately()) {
+    void startApp()
+  } else {
+    const browserWindow = window as WindowWithIdleCallback
+    const startFromLink = (event: MouseEvent) => {
+      if (appStarted) {
+        return
+      }
 
-    if (!target) {
-      return
+      const target = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href^="/"]') : null
+
+      if (!target) {
+        return
+      }
+
+      event.preventDefault()
+      window.history.pushState({}, '', target.getAttribute('href') || '/')
+      void startApp()
     }
 
-    event.preventDefault()
-    window.location.hash = new URL(target.href).hash
-    void startApp()
-  }
+    document.addEventListener('click', startFromLink)
 
-  document.addEventListener('click', startFromLink)
-
-  if (browserWindow.requestIdleCallback) {
-    browserWindow.requestIdleCallback(() => { void startApp() }, { timeout: 2500 })
-  } else {
-    window.setTimeout(() => { void startApp() }, 1500)
+    if (browserWindow.requestIdleCallback) {
+      browserWindow.requestIdleCallback(() => { void startApp() }, { timeout: 2500 })
+    } else {
+      window.setTimeout(() => { void startApp() }, 1500)
+    }
   }
 }

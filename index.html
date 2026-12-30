@@ -5,24 +5,26 @@
     <link rel="icon" type="image/png" href="/images/shifaway.png" />
     <link rel="apple-touch-icon" href="/images/shifaway.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Explore premium medical tourism in Bengaluru, India with Shifaway. Get assistance with hospital coordination, specialist treatments, medical travel, accommodation and recovery support." />
+    <meta name="description" content="Plan your medical journey to Bengaluru, India with Shifaway. Access leading hospitals, specialist treatment coordination, luxury accommodation and personalised travel assistance." />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="Shifaway" />
-    <link rel="canonical" href="https://shifaway.com/" />
-    <title>Medical Tourism in India | Shifaway</title>
-    
-    <!-- Open Graph / Facebook / WhatsApp -->
+    <link rel="canonical" href="https://shifaway.com/en/" />
+    <link rel="alternate" hreflang="en" href="https://shifaway.com/en/" />
+    <link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/" />
+    <link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/" />
+    <title>Medical Tourism in India | Premium Healthcare & Recovery | Shifaway</title>
+
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Shifaway" />
-    <meta property="og:title" content="Premium Medical Tourism in India | Shifaway" />
-    <meta property="og:description" content="Your healthcare journey in Bengaluru, India. Shifaway coordinates hospital access, treatment planning, travel assistance and premium recovery stays." />
-    <meta property="og:url" content="https://shifaway.com/" />
+    <meta property="og:title" content="Medical Tourism in India | Premium Healthcare & Recovery | Shifaway" />
+    <meta property="og:description" content="Your healthcare journey in Bengaluru, India, coordinated with premium hospital access and personalised recovery support." />
+    <meta property="og:url" content="https://shifaway.com/en/" />
+    <meta property="og:image" content="https://shifaway.com/images/shifaway.png" />
 
-    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Premium Medical Tourism in India | Shifaway" />
-    <meta name="twitter:description" content="Discover premium medical tourism, hospital coordination and personalised medical travel assistance in India with Shifaway." />
-    
+    <meta name="twitter:title" content="Medical Tourism in India | Premium Healthcare & Recovery | Shifaway" />
+    <meta name="twitter:description" content="Plan your medical journey to Bengaluru, India with Shifaway." />
+
     <style>
       body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
       html[dir="rtl"] .shell-ltr { display: none; }
@@ -56,7 +58,11 @@
     </style>
     <script>
       (() => {
-        const language = localStorage.getItem('shifaway-lang') || navigator.languages?.[0] || navigator.language || 'en'
+        const pathLang = location.pathname.split('/').filter(Boolean)[0]
+        const stored = localStorage.getItem('shifaway-lang')
+        const language = pathLang === 'ar' || pathLang === 'en'
+          ? pathLang
+          : stored || navigator.languages?.[0] || navigator.language || 'en'
         const isArabic = language.toLowerCase().startsWith('ar')
         document.documentElement.lang = isArabic ? 'ar' : 'en'
         document.documentElement.dir = isArabic ? 'rtl' : 'ltr'
@@ -90,7 +96,7 @@
                 </div>
               </div>
             </div>
-            <a href="#/contact" class="rounded bg-[#E0B04B] px-5 py-2 text-xs font-bold uppercase tracking-wider text-[#06122F]">
+            <a href="/en/contact" class="rounded bg-[#E0B04B] px-5 py-2 text-xs font-bold uppercase tracking-wider text-[#06122F]">
               <span class="shell-ltr">Estimate Your Cost</span>
               <span class="shell-rtl">احصل على تقدير التكلفة</span>
             </a>
@@ -108,28 +114,35 @@
                 </span>
               </div>
               <h1 class="mb-4 text-5xl font-bold leading-tight md:text-7xl">
-                <span class="shell-ltr">Luxury<br /><span class="italic text-[#E0B04B]">Healing</span><br />Redefined.</span>
-                <span class="shell-rtl">فخامة<br /><span class="italic text-[#E0B04B]">الشفاء</span><br />بمفهوم جديد.</span>
+                <span class="shell-ltr">Luxury Medical Care,<br /><span class="italic text-[#E0B04B]">Thoughtfully Coordinated.</span></span>
+                <span class="shell-rtl">رعاية طبية فاخرة،<br /><span class="italic text-[#E0B04B]">بتنسيق مدروس.</span></span>
               </h1>
               <p class="mb-8 max-w-lg text-lg text-gray-300">
-                <span class="shell-ltr">Premier medical facilitation in Bengaluru's most prestigious hospitals, paired with opulent 5-star recovery stays.</span>
-                <span class="shell-rtl">تيسير طبي فاخر في أرقى مستشفيات بنغالورو، مع إقامات تعافٍ فاخرة من فئة خمس نجوم.</span>
+                <span class="shell-ltr">Personalized treatment coordination, hospital access, and premium recovery support for international patients in Bengaluru.</span>
+                <span class="shell-rtl">تنسيق علاجي شخصي، ووصول إلى أفضل المستشفيات، ودعم تعافٍ متميّز للمرضى الدوليين في بنغالورو.</span>
               </p>
               <div class="flex flex-wrap gap-4">
-                <a href="#/contact" class="inline-flex items-center gap-2 rounded bg-[#E0B04B] px-8 py-3 text-sm font-bold uppercase tracking-wider text-[#06122F]">
+                <a href="/en/contact" class="inline-flex items-center gap-2 rounded bg-[#E0B04B] px-8 py-3 text-sm font-bold uppercase tracking-wider text-[#06122F]">
                   <span class="shell-ltr">Get Your Estimate</span>
                   <span class="shell-rtl">احصل على تقدير التكلفة</span>
                 </a>
-                <a href="#/contact" class="rounded border border-white/30 px-8 py-3 text-sm font-bold uppercase tracking-wider text-white">
-                  <span class="shell-ltr">Contact Us</span>
-                  <span class="shell-rtl">اتصل بنا</span>
-                </a>
+                <a href="/en/" class="rounded border border-white/30 px-8 py-3 text-sm font-bold uppercase tracking-wider text-white">English</a>
+                <a href="/ar/" class="rounded border border-white/30 px-8 py-3 text-sm font-bold uppercase tracking-wider text-white">العربية</a>
               </div>
             </div>
           </section>
         </main>
       </div>
     </div>
+    <script>
+      (() => {
+        const prefix = window.__SHIFAWAY_INITIAL_LANGUAGE__ === 'ar' ? '/ar' : '/en'
+        document.querySelectorAll('a[href^="/en"]').forEach((link) => {
+          const href = link.getAttribute('href')
+          if (href) link.setAttribute('href', href.replace('/en', prefix))
+        })
+      })()
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

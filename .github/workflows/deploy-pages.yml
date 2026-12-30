@@ -46,8 +46,18 @@ jobs:
 
       - name: Verify production artifact
         run: |
-          grep -R "#071B4A" dist/index.html dist/assets | head
+          grep -R "#071B4A" dist/en/index.html dist/assets | head
           grep -R "object-cover opacity-95" dist/assets | head
+          test -f dist/en/treatments/oncology/index.html
+          test -f dist/ar/services/index.html
+          test -f dist/404.html
+          grep -q "About Shifaway" dist/en/about/index.html
+          grep -q ">Oncology</h1>" dist/en/treatments/oncology/index.html
+          grep -q "شركاؤنا" dist/ar/partners/index.html
+          if grep -q "Luxury Medical Care" dist/en/about/index.html; then
+            echo "About page still contains the homepage heading"
+            exit 1
+          fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

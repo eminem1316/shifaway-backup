@@ -1,11 +1,543 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://shifaway.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://shifaway.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/" />
   </url>
-
+  <url>
+    <loc>https://shifaway.com/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/about/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/about/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/about/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/about/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/process/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/process/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/process/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/process/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/process/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/process/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/process/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/process/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/contact/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/contact/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/privacy-policy/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/privacy-policy/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/terms-of-service/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/terms-of-service/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/stem-cell-therapy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/stem-cell-therapy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/stem-cell-therapy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/stem-cell-therapy/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/stem-cell-therapy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/stem-cell-therapy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/stem-cell-therapy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/stem-cell-therapy/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/neurology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/neurology/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/neurology/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/neurology/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/neurology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/neurology/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/neurology/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/neurology/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/infertility/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/infertility/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/infertility/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/infertility/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/infertility/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/infertility/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/infertility/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/infertility/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/cardiac-care/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/cardiac-care/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/cardiac-care/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/cardiac-care/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/cardiac-care/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/cardiac-care/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/cardiac-care/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/cardiac-care/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/oncology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/oncology/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/oncology/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/oncology/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/oncology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/oncology/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/oncology/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/oncology/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/orthopedics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/orthopedics/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/orthopedics/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/orthopedics/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/orthopedics/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/orthopedics/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/orthopedics/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/orthopedics/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/neuro-surgery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/neuro-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/neuro-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/neuro-surgery/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/neuro-surgery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/neuro-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/neuro-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/neuro-surgery/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/maternity-ivf/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/maternity-ivf/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/maternity-ivf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/maternity-ivf/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/maternity-ivf/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/maternity-ivf/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/maternity-ivf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/maternity-ivf/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/ophthalmology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/ophthalmology/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/ophthalmology/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/ophthalmology/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/ophthalmology/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/ophthalmology/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/ophthalmology/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/ophthalmology/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/cosmetic-surgery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/cosmetic-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/cosmetic-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/cosmetic-surgery/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/cosmetic-surgery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/cosmetic-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/cosmetic-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/cosmetic-surgery/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/dental-care/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/dental-care/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/dental-care/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/dental-care/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/dental-care/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/dental-care/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/dental-care/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/dental-care/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/organ-transplant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/organ-transplant/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/organ-transplant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/organ-transplant/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/organ-transplant/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/organ-transplant/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/organ-transplant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/organ-transplant/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/treatments/bariatric-surgery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/bariatric-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/bariatric-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/bariatric-surgery/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/treatments/bariatric-surgery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/treatments/bariatric-surgery/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/treatments/bariatric-surgery/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/treatments/bariatric-surgery/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/services/travel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/travel/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/travel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/travel/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/services/travel/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/travel/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/travel/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/travel/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/services/luxury-transport/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/luxury-transport/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/luxury-transport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/luxury-transport/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/services/luxury-transport/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/luxury-transport/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/luxury-transport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/luxury-transport/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/services/accommodation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/accommodation/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/accommodation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/accommodation/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/services/accommodation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/accommodation/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/accommodation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/accommodation/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/services/attestation-apostille/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/attestation-apostille/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/attestation-apostille/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/attestation-apostille/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/services/attestation-apostille/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/attestation-apostille/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/attestation-apostille/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/attestation-apostille/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/services/language-support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/language-support/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/language-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/language-support/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/services/language-support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/language-support/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/language-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/language-support/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/services/leisure-tours/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/leisure-tours/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/leisure-tours/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/leisure-tours/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/services/leisure-tours/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/services/leisure-tours/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/services/leisure-tours/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/services/leisure-tours/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/manipal-hospitals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/manipal-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/manipal-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/manipal-hospitals/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/manipal-hospitals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/manipal-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/manipal-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/manipal-hospitals/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/apollo-hospitals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/apollo-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/apollo-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/apollo-hospitals/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/apollo-hospitals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/apollo-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/apollo-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/apollo-hospitals/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/fortis-healthcare/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/fortis-healthcare/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/fortis-healthcare/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/fortis-healthcare/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/fortis-healthcare/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/fortis-healthcare/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/fortis-healthcare/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/fortis-healthcare/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/aster-cmi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/aster-cmi/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/aster-cmi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/aster-cmi/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/aster-cmi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/aster-cmi/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/aster-cmi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/aster-cmi/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/cytecare-hospitals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/cytecare-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/cytecare-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/cytecare-hospitals/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/cytecare-hospitals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/cytecare-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/cytecare-hospitals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/cytecare-hospitals/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/ivf-access/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/ivf-access/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/ivf-access/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/ivf-access/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/ivf-access/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/ivf-access/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/ivf-access/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/ivf-access/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/shishu-ivf/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/shishu-ivf/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/shishu-ivf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/shishu-ivf/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/shishu-ivf/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/shishu-ivf/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/shishu-ivf/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/shishu-ivf/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/the-leela-palace/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/the-leela-palace/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/the-leela-palace/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/the-leela-palace/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/the-leela-palace/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/the-leela-palace/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/the-leela-palace/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/the-leela-palace/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/taj-bengaluru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/taj-bengaluru/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/taj-bengaluru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/taj-bengaluru/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/taj-bengaluru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/taj-bengaluru/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/taj-bengaluru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/taj-bengaluru/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/jw-marriott/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/jw-marriott/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/jw-marriott/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/jw-marriott/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/jw-marriott/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/jw-marriott/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/jw-marriott/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/jw-marriott/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/itc-gardenia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/itc-gardenia/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/itc-gardenia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/itc-gardenia/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/itc-gardenia/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/itc-gardenia/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/itc-gardenia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/itc-gardenia/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/the-ritz-carlton/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/the-ritz-carlton/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/the-ritz-carlton/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/the-ritz-carlton/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/the-ritz-carlton/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/the-ritz-carlton/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/the-ritz-carlton/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/the-ritz-carlton/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/conrad-bengaluru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/conrad-bengaluru/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/conrad-bengaluru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/conrad-bengaluru/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/conrad-bengaluru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/conrad-bengaluru/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/conrad-bengaluru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/conrad-bengaluru/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/shathayu-retreat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/shathayu-retreat/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/shathayu-retreat/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/shathayu-retreat/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/shathayu-retreat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/shathayu-retreat/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/shathayu-retreat/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/shathayu-retreat/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/ayurvedagram/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/ayurvedagram/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/ayurvedagram/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/ayurvedagram/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/ayurvedagram/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/ayurvedagram/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/ayurvedagram/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/ayurvedagram/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/lemon-tree-hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/lemon-tree-hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/lemon-tree-hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/lemon-tree-hotels/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/lemon-tree-hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/lemon-tree-hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/lemon-tree-hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/lemon-tree-hotels/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/en/partners/four-seasons-hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/four-seasons-hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/four-seasons-hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/four-seasons-hotels/" />
+  </url>
+  <url>
+    <loc>https://shifaway.com/ar/partners/four-seasons-hotels/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://shifaway.com/en/partners/four-seasons-hotels/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://shifaway.com/ar/partners/four-seasons-hotels/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shifaway.com/en/partners/four-seasons-hotels/" />
+  </url>
 </urlset>

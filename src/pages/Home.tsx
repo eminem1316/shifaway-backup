@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import LocaleLink from '../components/LocaleLink'
 import { Award, Heart, Stethoscope, Shield, Users, Star, Clock, ChevronRight, Plane, Car, Hotel, FileCheck, Languages, MapPin, Phone } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
@@ -26,15 +26,15 @@ const services = [
 ]
 
 const treatments = [
-  { key: 'stemCellTherapy', path: '/treatments/stem-cell-therapy', img: '/images/partners/Stem%20Cell.jpeg' },
-  { key: 'neurology', path: '/treatments/neurology', img: '/images/partners/Nurologo.jpeg' },
-  { key: 'infertility', path: '/treatments/infertility', img: '/images/partners/iNFERTILITY%20.jpeg' },
-  { key: 'cardiacCare', path: '/treatments/cardiac-care', img: '/images/partners/Heart.jpeg' },
-  { key: 'oncology', path: '/treatments/oncology', img: '/images/partners/tUMOR.jpeg' },
-  { key: 'orthopedics', path: '/treatments/orthopedics', img: '/images/partners/Ortho.jpeg' },
-  { key: 'neuroSurgery', path: '/treatments/neuro-surgery', img: '/images/partners/Neuro%20Surgery.jpeg' },
-  { key: 'maternityIvf', path: '/treatments/maternity-ivf', img: '/images/partners/Maternity%20IVF.jpeg' },
-  { key: 'ophthalmology', path: '/treatments/ophthalmology', img: '/images/partners/Opthmology.jpeg' },
+  { key: 'stemCellTherapy', path: '/treatments/stem-cell-therapy', img: '/images/treatments/stem-cell-therapy-bengaluru-india.webp' },
+  { key: 'neurology', path: '/treatments/neurology', img: '/images/treatments/neurology-treatment-bengaluru-india.webp' },
+  { key: 'infertility', path: '/treatments/infertility', img: '/images/treatments/infertility-treatment-bengaluru-india.webp' },
+  { key: 'cardiacCare', path: '/treatments/cardiac-care', img: '/images/treatments/cardiac-treatment-bengaluru-india.webp' },
+  { key: 'oncology', path: '/treatments/oncology', img: '/images/treatments/oncology-treatment-bengaluru-india.webp' },
+  { key: 'orthopedics', path: '/treatments/orthopedics', img: '/images/treatments/orthopedic-treatment-bengaluru-india.webp' },
+  { key: 'neuroSurgery', path: '/treatments/neuro-surgery', img: '/images/treatments/neurosurgery-treatment-bengaluru-india.webp' },
+  { key: 'maternityIvf', path: '/treatments/maternity-ivf', img: '/images/treatments/ivf-maternity-treatment-bengaluru-india.webp' },
+  { key: 'ophthalmology', path: '/treatments/ophthalmology', img: '/images/treatments/ophthalmology-treatment-bengaluru-india.webp' },
 ]
 
 const medicalPartners = [
@@ -70,11 +70,11 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-r from-[#071B4A] via-[#071B4A]/90 to-transparent z-10" />
         <img
           src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&h=1200&fit=crop&auto=format&q=35"
-          alt="Earth from space"
+          alt="Night view of Earth representing international patients travelling to India"
           width={900}
           height={1200}
           decoding="async"
-          fetchPriority="high"
+          {...{ fetchpriority: 'high' }}
           className="absolute inset-0 w-full h-full object-cover opacity-40"
           onError={(e) => { (e.target as HTMLImageElement).src = 'https://placehold.co/1920x1080/071B4A/E0B04B/png?text=Shifaway' }}
         />
@@ -96,12 +96,12 @@ export default function Home() {
             {t('home.heroSubtitle')}
           </p>
           <div className="flex flex-wrap gap-4">
-            <Link to="/contact" className="bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors inline-flex items-center gap-2">
+            <LocaleLink to="/contact" className="bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors inline-flex items-center gap-2">
               {t('common.getYourEstimate')} <ChevronRight size={16} className="rtl:rotate-180" />
-            </Link>
-            <Link to="/contact" className="border border-white/30 text-white px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-white/10 transition-colors">
+            </LocaleLink>
+            <LocaleLink to="/contact" className="border border-white/30 text-white px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-white/10 transition-colors">
               {t('common.contactUs')}
-            </Link>
+            </LocaleLink>
           </div>
           <div className="mt-12 bg-white/10 backdrop-blur-sm rounded-xl p-4 inline-flex items-center gap-3 max-w-sm">
             <Award size={24} className="text-[#E0B04B]" />
@@ -120,8 +120,8 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <img
-                src="/images/partners/Tousif%20Ulla%20Khan-%20pic.jpeg"
-                alt="Shifaway"
+                src="/images/shifaway-founder-portrait.webp"
+                alt="Portrait of the Shifaway founder"
                 width={420}
                 height={490}
                 loading="lazy"
@@ -144,9 +144,9 @@ export default function Home() {
               <blockquote className="text-[#06122F]/70 text-lg italic border-l-4 border-[#E0B04B] pl-4 mb-6">
                 {t('home.founderQuote')}
               </blockquote>
-              <Link to="/about" className="inline-flex items-center gap-2 text-[#C9972E] font-semibold hover:underline">
+              <LocaleLink to="/about" className="inline-flex items-center gap-2 text-[#C9972E] font-semibold hover:underline">
                 {t('common.readOurStory')} <ChevronRight size={16} className="rtl:rotate-180" />
-              </Link>
+              </LocaleLink>
             </div>
           </div>
         </div>
@@ -180,7 +180,7 @@ export default function Home() {
             <div className="relative">
               <img
                 src="https://images.unsplash.com/photo-1551076805-e1869033e561?w=420&h=425&fit=crop&auto=format&q=45"
-                alt="Medical excellence"
+                alt="Clinicians in a hospital setting representing partner medical care in Bengaluru"
                 width={420}
                 height={425}
                 loading="lazy"
@@ -226,7 +226,7 @@ export default function Home() {
             <div className="relative">
               <img
                 src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=420&h=425&fit=crop&auto=format&q=45"
-                alt="Beyond Borders healthcare"
+                alt="Healthcare setting representing Shifaway support for international patients in Bengaluru"
                 width={420}
                 height={425}
                 loading="lazy"
@@ -261,9 +261,9 @@ export default function Home() {
                 </div>
               </div>
               <div className="flex flex-wrap gap-4 items-center">
-                <Link to="/services" className="bg-[#071B4A] text-white px-6 py-3 rounded font-semibold text-sm hover:bg-[#0A245F] transition-colors">
+                <LocaleLink to="/services" className="bg-[#071B4A] text-white px-6 py-3 rounded font-semibold text-sm hover:bg-[#0A245F] transition-colors">
                   {t('home.explore')}
-                </Link>
+                </LocaleLink>
                 <a href="tel:+919986879931" dir="ltr" className="flex items-center gap-2 text-[#06122F]/70 text-sm hover:text-[#E0B04B] transition-colors">
                   <Phone size={14} className="text-[#E0B04B]" />
                   +91 9986879931
@@ -298,7 +298,7 @@ export default function Home() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
               {medicalPartners.map((p) => (
-                <Link key={p.name} to={p.path} className="bg-white/10 backdrop-blur rounded-xl p-3 sm:p-4 text-center hover:bg-white/20 transition-colors min-h-[7.5rem] flex flex-col items-center">
+                <LocaleLink key={p.name} to={p.path} className="bg-white/10 backdrop-blur rounded-xl p-3 sm:p-4 text-center hover:bg-white/20 transition-colors min-h-[7.5rem] flex flex-col items-center">
                   <div className="w-16 h-16 bg-white rounded-lg mx-auto mb-3 flex items-center justify-center px-1 shrink-0">
                     <img
                       src={p.logo}
@@ -311,7 +311,7 @@ export default function Home() {
                   </div>
                   <div className="font-semibold text-xs sm:text-sm leading-tight min-h-[2rem] flex items-center justify-center px-1 [overflow-wrap:anywhere]">{p.name}</div>
                   <div className="text-[#fde68a] text-[11px] sm:text-xs leading-tight mt-1 px-1 [overflow-wrap:anywhere]">{t(p.tagKey)}</div>
-                </Link>
+                </LocaleLink>
               ))}
             </div>
           </div>
@@ -326,7 +326,7 @@ export default function Home() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4">
               {hotelPartners.map((p) => (
-                <Link key={p.name} to={p.path} className="bg-white/10 backdrop-blur rounded-xl p-3 sm:p-4 text-center hover:bg-white/20 transition-colors min-h-[7.5rem] flex flex-col items-center">
+                <LocaleLink key={p.name} to={p.path} className="bg-white/10 backdrop-blur rounded-xl p-3 sm:p-4 text-center hover:bg-white/20 transition-colors min-h-[7.5rem] flex flex-col items-center">
                   <div className="w-16 h-16 bg-white rounded-lg mx-auto mb-3 flex items-center justify-center px-1 shrink-0">
                     <img
                       src={p.logo}
@@ -339,7 +339,7 @@ export default function Home() {
                   </div>
                   <div className="font-semibold text-xs leading-tight min-h-[2rem] flex items-center justify-center px-1 [overflow-wrap:anywhere]">{p.name}</div>
                   <div className="text-[#fde68a] text-[11px] sm:text-xs leading-tight mt-1 px-1 [overflow-wrap:anywhere]">{t(p.tagKey)}</div>
-                </Link>
+                </LocaleLink>
               ))}
             </div>
           </div>
@@ -360,9 +360,9 @@ export default function Home() {
                 {t('home.priceMatchDesc')}
               </p>
               <div className="flex items-center gap-4">
-                <Link to="/contact" className="bg-[#E0B04B] text-[#06122F] px-6 py-3 rounded font-bold text-sm inline-flex items-center gap-2 hover:bg-[#C9972E] transition-colors">
+                <LocaleLink to="/contact" className="bg-[#E0B04B] text-[#06122F] px-6 py-3 rounded font-bold text-sm inline-flex items-center gap-2 hover:bg-[#C9972E] transition-colors">
                   {t('common.uploadQuote')} <ChevronRight size={16} className="rtl:rotate-180" />
-                </Link>
+                </LocaleLink>
                 <span className="text-sm text-[#06122F]/60">{t('home.response24h')}</span>
               </div>
             </div>
@@ -392,13 +392,13 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((s) => (
-              <Link key={s.key} to={s.path} className="bg-white border border-[#D6D6D6]/50 rounded-xl p-6 hover:shadow-lg transition-shadow group">
+              <LocaleLink key={s.key} to={s.path} className="bg-white border border-[#D6D6D6]/50 rounded-xl p-6 hover:shadow-lg transition-shadow group">
                 <div className="bg-[#071B4A] w-12 h-12 rounded-lg flex items-center justify-center mb-4">
                   <s.icon size={24} className="text-[#E0B04B]" />
                 </div>
                 <h3 className="font-bold text-[#071B4A] mb-2 group-hover:text-[#E0B04B] transition-colors">{t(`home.services.${s.key}.title`)}</h3>
                 <p className="text-[#06122F]/60 text-sm">{t(`home.services.${s.key}.desc`)}</p>
-              </Link>
+              </LocaleLink>
             ))}
           </div>
         </div>
@@ -415,11 +415,11 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {treatments.map((treatment) => (
-              <Link key={treatment.key} to={treatment.path} className="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow group">
+              <LocaleLink key={treatment.key} to={treatment.path} className="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow group">
                 <div className="h-48 overflow-hidden">
                   <img
                     src={treatment.img}
-                    alt={t(`treatments.items.${treatment.key}.title`)}
+                    alt={`${t(`treatments.items.${treatment.key}.title`)} coordination for international patients in Bengaluru`}
                     width={400}
                     height={300}
                     loading="lazy"
@@ -434,13 +434,13 @@ export default function Home() {
                     {t('common.inquireNow')} <ChevronRight size={14} className="rtl:rotate-180" />
                   </span>
                 </div>
-              </Link>
+              </LocaleLink>
             ))}
           </div>
           <div className="text-center mt-8">
-            <Link to="/treatments" className="inline-flex items-center gap-2 bg-[#071B4A] text-white px-6 py-3 rounded font-semibold text-sm hover:bg-[#0A245F] transition-colors">
+            <LocaleLink to="/treatments" className="inline-flex items-center gap-2 bg-[#071B4A] text-white px-6 py-3 rounded font-semibold text-sm hover:bg-[#0A245F] transition-colors">
               {t('common.viewAllTreatments')} <ChevronRight size={16} className="rtl:rotate-180" />
-            </Link>
+            </LocaleLink>
           </div>
         </div>
       </section>

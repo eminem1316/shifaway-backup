@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import LocaleLink from '../components/LocaleLink'
 import { Heart, Eye, Users, Star, ChevronRight, Clock, Building } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
@@ -38,8 +38,8 @@ export default function About() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <div className="relative mx-auto w-full max-w-sm sm:max-w-md overflow-hidden rounded-2xl shadow-xl aspect-[4/5] bg-[#071B4A]">
               <img
-                src="/images/partners/Tousif%20Ulla%20Khan-%20pic.jpeg"
-                alt="Shifaway"
+                src="/images/shifaway-founder-portrait.webp"
+                alt="Portrait of the Shifaway founder"
                 className="h-full w-full object-cover"
                 onError={(e) => { (e.target as HTMLImageElement).src = 'https://placehold.co/600x700/071B4A/E0B04B/png?text=Founder' }}
               />
@@ -125,9 +125,9 @@ export default function About() {
 
       {/* CTA */}
       <section className="py-16 bg-[#071B4A] text-center">
-        <Link to="/contact" className="inline-flex items-center gap-2 bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors">
+        <LocaleLink to="/contact" className="inline-flex items-center gap-2 bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors">
           {t('common.contactUsToday')} <ChevronRight size={16} className="rtl:rotate-180" />
-        </Link>
+        </LocaleLink>
       </section>
     </div>
   )

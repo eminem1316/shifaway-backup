@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { useLocation } from 'react-router-dom'
 import { Award, Briefcase, Building2, Grid3X3, HeartPulse, Home as HomeIcon, Info, ListChecks, MessageCircle, X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
+import { stripLocale } from '../i18n/locale'
 import LanguageSwitcher from './LanguageSwitcher'
+import LocaleLink from './LocaleLink'
 
 export default function Navbar() {
   const [moreOpen, setMoreOpen] = useState(false)
@@ -29,7 +31,8 @@ export default function Navbar() {
     { label: t('nav.process'), path: '/process', icon: ListChecks },
     { label: t('nav.partners'), path: '/partners', icon: Building2 },
   ]
-  const matchesRoute = (path: string) => path === '/' ? location.pathname === '/' : location.pathname.startsWith(path)
+  const currentPath = stripLocale(location.pathname).path
+  const matchesRoute = (path: string) => path === '/' ? currentPath === '/' : currentPath === path || currentPath.startsWith(`${path}/`)
   const isMoreActive = moreLinks.some((link) => matchesRoute(link.path))
   const estimateLabel = t('nav.estimate').split(' ')[0]
 
@@ -54,19 +57,19 @@ export default function Navbar() {
       <nav className="bg-[#071B4A] text-white sticky top-0 z-50 shadow-lg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
-            <Link to="/" className="flex items-center gap-2">
+            <LocaleLink to="/" className="flex items-center gap-2">
               <div className="flex items-center">
-                <img src="/images/shifaway.png" alt="Shifaway" width={40} height={40} className="h-10 w-10 rounded bg-white object-contain p-1" />
+                <img src="/images/shifaway.png" alt="Shifaway medical tourism" width={40} height={40} className="h-10 w-10 rounded bg-white object-contain p-1" />
                 <div className="ml-2 hidden sm:block">
                   <div className="text-xs font-semibold tracking-wider uppercase">Shifaway</div>
                   <div className="text-[10px] tracking-widest uppercase text-[#D6D6D6]">{t('brand.wellnessTourism')}</div>
                 </div>
               </div>
-            </Link>
+            </LocaleLink>
 
             <div className="hidden lg:flex items-center gap-6">
               {navLinks.map((link) => (
-                <Link
+                <LocaleLink
                   key={link.path}
                   to={link.path}
                   className={`text-xs font-semibold tracking-wider uppercase transition-colors hover:text-[#E0B04B] ${
@@ -74,18 +77,18 @@ export default function Navbar() {
                   }`}
                 >
                   {link.label}
-                </Link>
+                </LocaleLink>
               ))}
             </div>
 
             <div className="hidden lg:flex items-center gap-3">
               <LanguageSwitcher />
-              <Link
+              <LocaleLink
                 to="/contact"
                 className="bg-[#E0B04B] text-[#06122F] px-5 py-2 rounded text-xs font-bold tracking-wider uppercase hover:bg-[#C9972E] transition-colors"
               >
                 {t('nav.estimate')}
-              </Link>
+              </LocaleLink>
             </div>
 
             <div className="flex items-center gap-2 lg:hidden">
@@ -129,7 +132,7 @@ export default function Navbar() {
                 const active = matchesRoute(link.path)
 
                 return (
-                  <Link
+                  <LocaleLink
                     key={link.path}
                     to={link.path}
                     aria-current={active ? 'page' : undefined}
@@ -140,7 +143,7 @@ export default function Navbar() {
                   >
                     <Icon size={18} />
                     {link.label}
-                  </Link>
+                  </LocaleLink>
                 )
               })}
             </div>
@@ -155,7 +158,7 @@ export default function Navbar() {
             const active = matchesRoute(link.path)
 
             return (
-              <Link
+              <LocaleLink
                 key={link.path}
                 to={link.path}
                 aria-current={active ? 'page' : undefined}
@@ -166,23 +169,23 @@ export default function Navbar() {
                 {active && <span className="absolute top-0 h-0.5 w-8 rounded-full bg-[#E0B04B]" />}
                 <Icon size={19} />
                 <span className="max-w-full truncate">{link.label}</span>
-              </Link>
+              </LocaleLink>
             )
           })}
 
-          <Link to="/contact" className="flex min-h-14 flex-col items-center justify-end gap-1 text-[10px] font-black uppercase tracking-wide text-[#E0B04B]">
+          <LocaleLink to="/contact" className="flex min-h-14 flex-col items-center justify-end gap-1 text-[10px] font-black uppercase tracking-wide text-[#E0B04B]">
             <span className="flex h-14 w-14 -translate-y-3 items-center justify-center rounded-full border-4 border-[#071B4A] bg-[#E0B04B] text-[#06122F] shadow-lg shadow-black/20">
               <Award size={24} />
             </span>
             <span className="-mt-3 max-w-full truncate">{estimateLabel}</span>
-          </Link>
+          </LocaleLink>
 
           {bottomLinks.slice(2).map((link) => {
             const Icon = link.icon
             const active = matchesRoute(link.path)
 
             return (
-              <Link
+              <LocaleLink
                 key={link.path}
                 to={link.path}
                 aria-current={active ? 'page' : undefined}
@@ -193,7 +196,7 @@ export default function Navbar() {
                 {active && <span className="absolute top-0 h-0.5 w-8 rounded-full bg-[#E0B04B]" />}
                 <Icon size={19} />
                 <span className="max-w-full truncate">{link.label}</span>
-              </Link>
+              </LocaleLink>
             )
           })}
         </div>

@@ -546,5 +546,72 @@
     "copyright": "© 2026 SHIFAWAY",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service"
+  },
+  "notFound": {
+    "badge": "404",
+    "title": "Page not found",
+    "text": "The page you requested is not available. Return home to continue exploring Shifaway."
+  },
+  "detail": {
+    "treatmentOverview": "Treatment Overview",
+    "serviceOverview": "Service Overview",
+    "treatmentFeatures": "Treatment Features",
+    "serviceFeatures": "Service Features",
+    "keyBenefits": "Key Benefits",
+    "howItWorks": "How It Works",
+    "step": "Step",
+    "internationalTitle": "For International Patients",
+    "internationalText": "Shifaway helps international patients request an evaluation, share medical records with partner hospitals, and coordinate travel, accommodation and recovery support. After you enquire, the care team reviews the information provided and explains the next coordination steps.",
+    "processLink": "How the process works",
+    "servicesLink": "Travel and stay services",
+    "partnersLink": "Partner hospitals and hotels",
+    "bookingNote": "We recommend booking this {{type}} at least 2 weeks in advance to ensure availability of preferred options.",
+    "urgentContact": "Contact support for urgent requests",
+    "treatment": "treatment",
+    "service": "service",
+    "atAGlance": "At a Glance",
+    "allTreatments": "All Treatments",
+    "allServices": "All Services",
+    "allPartners": "All Partners",
+    "partnerWhyTitle": "Why {{name}} for Your Healing?",
+    "partnerWhyText": "Partnering with {{name}} ensures that you receive not just a service, but a holistic experience tailored to your recovery. Their commitment to excellence aligns perfectly with Shifaway's philosophy of care, comfort, and clinical precision."
+  },
+  "legal": {
+    "badge": "Legal",
+    "updated": "Last updated: February 2026",
+    "privacy": {
+      "titleStart": "Privacy",
+      "titleHighlight": "Policy.",
+      "sections": [
+        { "title": "1. Introduction", "body": "Shifaway is committed to protecting your privacy and personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our website and medical tourism facilitation services." },
+        { "title": "2. Information We Collect", "body": "We may collect personal identification information, contact details, medical records, travel preferences, passport and visa information, payment information, and communications you share with our team while planning your medical journey." },
+        { "title": "3. How We Use Your Information", "body": "Your information is used to coordinate medical consultations, arrange travel and accommodation, process documentation, communicate with partner hospitals, provide translation and concierge support, improve our services, and comply with legal obligations." },
+        { "title": "4. Sharing of Information", "body": "We share information only with trusted partner hospitals, hotels, transport providers, visa/documentation providers, insurance partners, and professional advisors as required to deliver our services. We do not sell your personal information." },
+        { "title": "5. Data Security", "body": "We implement industry-standard security measures to protect your personal and medical data, including encrypted data transmission, secure storage systems, access controls, and regular security reviews. No electronic method is completely secure, but we work to protect your data responsibly." },
+        { "title": "6. Data Retention", "body": "We retain your personal information for as long as necessary to fulfill the purposes described in this policy or as required by applicable law. Medical records shared with us may be retained for follow-up care and legal compliance." },
+        { "title": "7. Your Rights", "body": "You may request access, correction, deletion, withdrawal of consent, or object to processing of your personal data, subject to legal and contractual obligations." },
+        { "title": "8. Cookies", "body": "Our website may use cookies and similar tracking technologies to enhance browsing, analyze traffic, and support translation services. You can manage cookie preferences through your browser settings." },
+        { "title": "9. Third-Party Links", "body": "Our website may link to third-party websites such as partner hospitals and hotels. We are not responsible for their privacy practices and encourage you to review their policies independently." },
+        { "title": "10. Contact Us", "body": "For questions about this Privacy Policy or your data rights, contact Shifaway at abudanish@shifaway.com, +91 99868 79931 / +91 8892536694, Bengaluru, Karnataka, India - 5600005." }
+      ]
+    },
+    "terms": {
+      "titleStart": "Terms of",
+      "titleHighlight": "Service.",
+      "sections": [
+        { "title": "1. Agreement to Terms", "body": "By accessing and using the Shifaway website and services, you agree to be bound by these Terms of Service. If you do not agree with any part of these terms, you may not access or use our services." },
+        { "title": "2. Our Services", "body": "Shifaway acts as a medical tourism facilitator. We coordinate medical consultations, hospital referrals, travel arrangements, accommodation, transport, documentation assistance, interpretation, and leisure arrangements. We do not directly provide medical treatment." },
+        { "title": "3. Cost Estimates & Pricing", "body": "Cost estimates provided through the website or our team are approximate and for informational purposes only. Final pricing depends on the patient condition, treatment complexity, hospital selection, and medical evaluation." },
+        { "title": "4. Price Match Guarantee", "body": "Our Best Price Guarantee applies to official written quotes from comparable accredited facilitators and equivalent-quality hospitals, subject to verification before booking confirmation." },
+        { "title": "5. Medical Disclaimer", "body": "Shifaway does not provide medical advice, diagnosis, or treatment. Medical decisions are made between patients and licensed professionals at partner hospitals." },
+        { "title": "6. User Responsibilities", "body": "You agree to provide accurate personal and medical information, disclose relevant medical history, obtain required travel documents and insurance, comply with hospital and Indian law requirements, and make timely payments." },
+        { "title": "7. Booking & Cancellation", "body": "Bookings are confirmed upon receipt of required deposits or advance payments. Cancellation and refund policies vary depending on hospitals, hotels, flights, and other partner terms." },
+        { "title": "8. Limitation of Liability", "body": "Shifaway is not liable for medical outcomes, travel disruptions, visa rejections, indirect damages, or circumstances beyond reasonable control. Our role is limited to facilitation services." },
+        { "title": "9. Intellectual Property", "body": "All website content, including text, graphics, logos, images, and software, is the property of Shifaway or its suppliers and may not be reproduced without permission." },
+        { "title": "10. Governing Law", "body": "These Terms are governed by the laws of India. Disputes are subject to the jurisdiction of courts in Bengaluru, Karnataka, India." },
+        { "title": "11. Changes to Terms", "body": "We may modify these Terms at any time. Continued use of our services after changes are posted constitutes acceptance of the revised terms." },
+        { "title": "12. Contact Us", "body": "For questions about these Terms, contact Shifaway at abudanish@shifaway.com, +91 99868 79931 / +91 8892536694, Bengaluru, Karnataka, India - 5600005." }
+      ]
+    }
   }
 }

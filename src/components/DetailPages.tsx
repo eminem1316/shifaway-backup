@@ -1,4 +1,5 @@
-import { Link } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+import LocaleLink from './LocaleLink'
 import { ArrowLeft, CheckCircle, ChevronRight, Info, MapPin, Sparkles } from 'lucide-react'
 
 type Feature = {
@@ -37,8 +38,8 @@ type PartnerDetail = {
 type CareDetailPageProps = {
   detail: CareDetail
   backTo: string
-  overviewTitle: string
-  featuresTitle: string
+  overviewTitle?: string
+  featuresTitle?: string
   bookingType: 'service' | 'treatment'
   imageSrc?: string
 }
@@ -48,15 +49,16 @@ type PartnerDetailPageProps = {
   backTo: string
 }
 
-export function CareDetailPage({ detail, backTo, overviewTitle, featuresTitle, bookingType, imageSrc }: CareDetailPageProps) {
+export function CareDetailPage({ detail, backTo, bookingType, imageSrc }: CareDetailPageProps) {
+  const { t } = useTranslation()
+
   return (
     <div className="bg-[#F5F5F5] text-[#071B4A]">
       <section className="relative overflow-hidden rounded-b-[2rem] bg-[#071B4A] px-4 py-16 text-white sm:px-6 lg:px-8">
         {imageSrc && (
           <img
             src={imageSrc}
-            alt=""
-            aria-hidden="true"
+            alt={`${detail.title} support for international patients`}
             width={1600}
             height={900}
             loading="eager"
@@ -69,10 +71,10 @@ export function CareDetailPage({ detail, backTo, overviewTitle, featuresTitle, b
         <div className="absolute right-0 top-0 h-96 w-96 translate-x-1/2 -translate-y-1/2 rounded-full bg-[#E0B04B]/10 blur-3xl" />
         <div className="relative mx-auto max-w-7xl">
           <div>
-            <Link to={backTo} className="mb-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white/70 transition-colors hover:text-[#E0B04B]">
+            <LocaleLink to={backTo} className="mb-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white/70 transition-colors hover:text-[#E0B04B]">
               <ArrowLeft size={16} className="rtl:rotate-180" />
-              {detail.backLabel}
-            </Link>
+              {t(bookingType === 'treatment' ? 'detail.allTreatments' : 'detail.allServices')}
+            </LocaleLink>
             <h1 className="mb-4 text-4xl font-bold md:text-6xl">{detail.title}</h1>
             <p className="max-w-2xl text-lg text-white/70">{detail.subtitle}</p>
           </div>
@@ -84,11 +86,11 @@ export function CareDetailPage({ detail, backTo, overviewTitle, featuresTitle, b
           <div className="sticky top-24 rounded-[2rem] border border-[#E0B04B]/10 bg-white p-8 shadow-lg">
             <h2 className="mb-6 flex items-center gap-2 text-xl font-bold">
               <Info size={20} className="text-[#E0B04B]" />
-              {overviewTitle}
+              {t(bookingType === 'treatment' ? 'detail.treatmentOverview' : 'detail.serviceOverview')}
             </h2>
             <p className="mb-8 text-sm leading-relaxed text-[#06122F]/70 md:text-base">{detail.overview}</p>
             <div className="space-y-4">
-              <h3 className="text-sm font-black uppercase tracking-widest text-[#E0B04B]">Key Benefits</h3>
+              <h3 className="text-sm font-black uppercase tracking-widest text-[#E0B04B]">{t('detail.keyBenefits')}</h3>
               <ul className="space-y-3">
                 {detail.benefits.map((benefit) => (
                   <li key={benefit} className="flex items-start gap-3 text-sm text-[#06122F]/70">
@@ -99,17 +101,17 @@ export function CareDetailPage({ detail, backTo, overviewTitle, featuresTitle, b
               </ul>
             </div>
             <div className="mt-8 border-t border-[#D6D6D6]/50 pt-8">
-              <Link to="/contact" className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#E0B04B] px-6 py-4 text-xs font-black uppercase tracking-widest text-[#06122F] shadow-lg shadow-[#E0B04B]/20 transition-colors hover:bg-[#C9972E]">
-                Estimate Your Cost
+              <LocaleLink to="/contact" className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#E0B04B] px-6 py-4 text-xs font-black uppercase tracking-widest text-[#06122F] shadow-lg shadow-[#E0B04B]/20 transition-colors hover:bg-[#C9972E]">
+                {t('common.estimateYourCost')}
                 <ChevronRight size={16} className="rtl:rotate-180" />
-              </Link>
+              </LocaleLink>
             </div>
           </div>
         </aside>
 
         <div className="space-y-12 lg:col-span-8">
           <section>
-            <h2 className="mb-6 text-2xl font-bold">{featuresTitle}</h2>
+            <h2 className="mb-6 text-2xl font-bold">{t(bookingType === 'treatment' ? 'detail.treatmentFeatures' : 'detail.serviceFeatures')}</h2>
             <div className="grid gap-6 md:grid-cols-2">
               {detail.features.map((feature) => (
                 <div key={feature.title} className="rounded-2xl border border-[#D6D6D6]/50 bg-white p-6 shadow-sm">
@@ -121,14 +123,14 @@ export function CareDetailPage({ detail, backTo, overviewTitle, featuresTitle, b
           </section>
 
           <section>
-            <h2 className="mb-8 text-2xl font-bold">How It Works</h2>
+            <h2 className="mb-8 text-2xl font-bold">{t('detail.howItWorks')}</h2>
             <div className="relative space-y-8 border-l border-[#E0B04B]/40 pl-8 rtl:border-l-0 rtl:border-r rtl:pl-0 rtl:pr-8">
               {detail.steps.map((step) => (
                 <div key={step.number} className="relative">
                   <div className="absolute -left-[41px] top-1 flex h-5 w-5 items-center justify-center rounded-full border-2 border-[#E0B04B] bg-[#F5F5F5] rtl:-right-[41px] rtl:left-auto">
                     <div className="h-1.5 w-1.5 rounded-full bg-[#E0B04B]" />
                   </div>
-                  <p className="mb-1 text-xs font-black uppercase tracking-widest text-[#E0B04B]">Step {step.number}</p>
+                  <p className="mb-1 text-xs font-black uppercase tracking-widest text-[#E0B04B]">{t('detail.step')} {step.number}</p>
                   <h3 className="text-lg font-bold">{step.title}</h3>
                   <p className="mt-2 text-sm text-[#06122F]/70">{step.description}</p>
                 </div>
@@ -137,12 +139,20 @@ export function CareDetailPage({ detail, backTo, overviewTitle, featuresTitle, b
           </section>
 
           <section className="rounded-2xl border border-[#D6D6D6]/50 bg-white p-8 shadow-sm">
-            <h2 className="mb-2 text-2xl font-bold">Planning Your Trip?</h2>
-            <p className="mb-4 text-[#06122F]/70">We recommend booking this {bookingType} at least 2 weeks in advance to ensure availability of preferred options.</p>
-            <Link to="/contact" className="inline-flex items-center gap-2 text-sm font-bold text-[#E0B04B] hover:underline">
-              Contact support for urgent requests
+            <h2 className="mb-2 text-2xl font-bold">{t('detail.internationalTitle')}</h2>
+            <p className="mb-4 text-[#06122F]/70">
+              {t('detail.internationalText')}
+            </p>
+            <div className="mb-4 flex flex-wrap gap-3 text-sm">
+              <LocaleLink to="/process" className="font-bold text-[#071B4A] hover:text-[#E0B04B]">{t('detail.processLink')}</LocaleLink>
+              <LocaleLink to="/services" className="font-bold text-[#071B4A] hover:text-[#E0B04B]">{t('detail.servicesLink')}</LocaleLink>
+              <LocaleLink to="/partners" className="font-bold text-[#071B4A] hover:text-[#E0B04B]">{t('detail.partnersLink')}</LocaleLink>
+            </div>
+            <p className="mb-4 text-[#06122F]/70">{t('detail.bookingNote', { type: t(`detail.${bookingType}`) })}</p>
+            <LocaleLink to="/contact" className="inline-flex items-center gap-2 text-sm font-bold text-[#E0B04B] hover:underline">
+              {t('detail.urgentContact')}
               <ChevronRight size={16} className="rtl:rotate-180" />
-            </Link>
+            </LocaleLink>
           </section>
         </div>
       </section>
@@ -151,15 +161,17 @@ export function CareDetailPage({ detail, backTo, overviewTitle, featuresTitle, b
 }
 
 export function PartnerDetailPage({ detail, backTo }: PartnerDetailPageProps) {
+  const { t } = useTranslation()
+
   return (
     <div className="bg-[#F5F5F5] text-[#071B4A]">
       <section className="relative overflow-hidden rounded-b-[2rem] bg-[#071B4A] px-4 py-16 text-white sm:px-6 lg:px-8">
         <div className="absolute right-0 top-0 h-96 w-96 translate-x-1/2 -translate-y-1/2 rounded-full bg-[#E0B04B]/10 blur-3xl" />
         <div className="relative mx-auto max-w-7xl">
-          <Link to={backTo} className="mb-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white/70 transition-colors hover:text-[#E0B04B]">
+          <LocaleLink to={backTo} className="mb-8 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white/70 transition-colors hover:text-[#E0B04B]">
             <ArrowLeft size={16} className="rtl:rotate-180" />
-            {detail.backLabel}
-          </Link>
+            {t('detail.allPartners')}
+          </LocaleLink>
           <p className="mb-3 text-xs font-black uppercase tracking-widest text-[#E0B04B]">{detail.category}</p>
           <h1 className="mb-4 text-4xl font-bold md:text-6xl">{detail.name}</h1>
           <p className="max-w-2xl text-lg text-white/70">{detail.intro}</p>
@@ -175,7 +187,7 @@ export function PartnerDetailPage({ detail, backTo }: PartnerDetailPageProps) {
           <div className="rounded-[2rem] border border-[#E0B04B]/10 bg-white p-8 shadow-lg lg:col-span-1">
             <h2 className="mb-6 flex items-center gap-2 text-xl font-bold">
               <Sparkles size={20} className="text-[#E0B04B]" />
-              At a Glance
+              {t('detail.atAGlance')}
             </h2>
             <div className="space-y-5">
               {detail.glance.map((item) => (
@@ -205,8 +217,8 @@ export function PartnerDetailPage({ detail, backTo }: PartnerDetailPageProps) {
             </div>
 
             <div className="rounded-[2rem] bg-[#071B4A] p-8 text-white">
-              <h2 className="mb-3 text-2xl font-bold">Why {detail.name} for Your Healing?</h2>
-              <p className="text-white/70">Partnering with {detail.name} ensures that you receive not just a service, but a holistic experience tailored to your recovery. Their commitment to excellence aligns perfectly with Shifaway's philosophy of care, comfort, and clinical precision.</p>
+              <h2 className="mb-3 text-2xl font-bold">{t('detail.partnerWhyTitle', { name: detail.name })}</h2>
+              <p className="text-white/70">{t('detail.partnerWhyText', { name: detail.name })}</p>
             </div>
           </div>
         </div>

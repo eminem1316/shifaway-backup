@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Page Not Found | Shifaway</title>
+    <link rel="canonical" href="https://shifaway.com/" />
+    <script>
+      const known = ["/about","/services","/treatments","/partners","/process","/contact","/privacy-policy","/terms-of-service","/treatments/stem-cell-therapy","/treatments/neurology","/treatments/infertility","/treatments/cardiac-care","/treatments/oncology","/treatments/orthopedics","/treatments/neuro-surgery","/treatments/maternity-ivf","/treatments/ophthalmology","/treatments/cosmetic-surgery","/treatments/dental-care","/treatments/organ-transplant","/treatments/bariatric-surgery","/services/travel","/services/luxury-transport","/services/accommodation","/services/attestation-apostille","/services/language-support","/services/leisure-tours","/partners/manipal-hospitals","/partners/apollo-hospitals","/partners/fortis-healthcare","/partners/aster-cmi","/partners/cytecare-hospitals","/partners/ivf-access","/partners/shishu-ivf","/partners/the-leela-palace","/partners/taj-bengaluru","/partners/jw-marriott","/partners/itc-gardenia","/partners/the-ritz-carlton","/partners/conrad-bengaluru","/partners/shathayu-retreat","/partners/ayurvedagram","/partners/lemon-tree-hotels","/partners/four-seasons-hotels"]
+      const path = location.pathname.replace(/\/$/, '') || '/'
+      const lang = (() => {
+        const stored = localStorage.getItem('shifaway-lang')
+        const language = stored || navigator.languages?.[0] || navigator.language || 'en'
+        return language.toLowerCase().startsWith('ar') ? 'ar' : 'en'
+      })()
+      if (known.includes(path)) {
+        location.replace('/' + lang + path + location.search + location.hash)
+      } else {
+        const detail = path.match(/^\/(en|ar)\/(treatments|services|partners)\/[^/]+$/)
+        if (detail) {
+          location.replace('/' + detail[1] + '/' + detail[2] + location.search + location.hash)
+        } else if (path.startsWith('/ar')) {
+          document.documentElement.lang = 'ar'
+          document.documentElement.dir = 'rtl'
+        }
+      }
+    </script>
+    <style>
+      body { margin: 0; font-family: ui-sans-serif, system-ui, sans-serif; background: #F5F5F5; color: #071B4A; }
+      main { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 2rem; text-align: center; }
+      a { color: #06122F; background: #E0B04B; padding: 0.75rem 1.5rem; border-radius: 0.25rem; text-decoration: none; font-weight: 700; }
+      html[dir="rtl"] .copy-en, html[dir="ltr"] .copy-ar, html:not([dir="rtl"]) .copy-ar { display: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="copy-en">
+        <p>404</p>
+        <h1>Page not found</h1>
+        <p>The page you requested is not available.</p>
+        <p><a href="/en/">Go to the English homepage</a></p>
+        <p><a href="/ar/">الانتقال إلى الصفحة العربية</a></p>
+      </div>
+      <div class="copy-ar">
+        <p>404</p>
+        <h1>الصفحة غير موجودة</h1>
+        <p>الصفحة التي طلبتها غير متاحة.</p>
+        <p><a href="/ar/">العودة إلى الصفحة العربية</a></p>
+        <p><a href="/en/">Go to the English homepage</a></p>
+      </div>
+    </main>
+  </body>
+</html>

@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import LocaleLink from './LocaleLink'
 import { Instagram, Twitter, Linkedin, Facebook, Ghost, MapPin, Phone, Mail, Globe, Send } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
@@ -20,9 +20,16 @@ const serviceLinks = [
 ]
 
 const treatmentLinks = [
-  'cardiacCare', 'oncology', 'orthopedics', 'neuroSurgery',
-  'maternityIvf', 'ophthalmology', 'cosmeticSurgery', 'dentalCare',
-  'organTransplant', 'bariatricSurgery',
+  { key: 'cardiacCare', path: '/treatments/cardiac-care' },
+  { key: 'oncology', path: '/treatments/oncology' },
+  { key: 'orthopedics', path: '/treatments/orthopedics' },
+  { key: 'neuroSurgery', path: '/treatments/neuro-surgery' },
+  { key: 'maternityIvf', path: '/treatments/maternity-ivf' },
+  { key: 'ophthalmology', path: '/treatments/ophthalmology' },
+  { key: 'cosmeticSurgery', path: '/treatments/cosmetic-surgery' },
+  { key: 'dentalCare', path: '/treatments/dental-care' },
+  { key: 'organTransplant', path: '/treatments/organ-transplant' },
+  { key: 'bariatricSurgery', path: '/treatments/bariatric-surgery' },
 ]
 
 export default function Footer() {
@@ -38,7 +45,7 @@ export default function Footer() {
               <span>{t('footer.established')}</span>
             </div>
             <div className="flex items-center gap-2 mb-4">
-              <img src="/images/shifaway.png" alt="Shifaway" width={44} height={44} className="h-11 w-11 rounded bg-white object-contain p-1" />
+              <img src="/images/shifaway.png" alt="Shifaway medical tourism" width={44} height={44} className="h-11 w-11 rounded bg-white object-contain p-1" />
               <div className="ml-1">
                 <div className="text-sm font-semibold tracking-wider uppercase">{t('footer.wellnessTourism')}</div>
               </div>
@@ -92,9 +99,9 @@ export default function Footer() {
             <ul className="space-y-2">
               {navigationLinks.map((link) => (
                 <li key={link.path}>
-                  <Link to={link.path} className="text-[#D6D6D6] text-sm hover:text-[#E0B04B] transition-colors">
+                  <LocaleLink to={link.path} className="text-[#D6D6D6] text-sm hover:text-[#E0B04B] transition-colors">
                     {t(link.labelKey)}
-                  </Link>
+                  </LocaleLink>
                 </li>
               ))}
             </ul>
@@ -105,9 +112,9 @@ export default function Footer() {
             <ul className="space-y-2">
               {serviceLinks.map((link) => (
                 <li key={link.path}>
-                  <Link to={link.path} className="text-[#D6D6D6] text-sm hover:text-[#E0B04B] transition-colors">
+                  <LocaleLink to={link.path} className="text-[#D6D6D6] text-sm hover:text-[#E0B04B] transition-colors">
                     {t(link.labelKey)}
-                  </Link>
+                  </LocaleLink>
                 </li>
               ))}
             </ul>
@@ -117,10 +124,10 @@ export default function Footer() {
             <h4 className="text-[#E0B04B] font-semibold text-sm uppercase tracking-wider mb-4">{t('footer.treatments')}</h4>
             <ul className="space-y-2">
               {treatmentLinks.map((treatment) => (
-                <li key={treatment}>
-                  <Link to="/treatments" className="text-[#D6D6D6] text-sm hover:text-[#E0B04B] transition-colors">
-                    {t(`treatments.items.${treatment}.title`)}
-                  </Link>
+                <li key={treatment.key}>
+                  <LocaleLink to={treatment.path} className="text-[#D6D6D6] text-sm hover:text-[#E0B04B] transition-colors">
+                    {t(`treatments.items.${treatment.key}.title`)}
+                  </LocaleLink>
                 </li>
               ))}
             </ul>
@@ -167,8 +174,8 @@ export default function Footer() {
             {t('footer.copyright')}
           </div>
           <div className="flex gap-4 text-[#D6D6D6]/70 text-xs">
-            <Link to="/privacy-policy" className="hover:text-[#E0B04B]">{t('footer.privacyPolicy')}</Link>
-            <Link to="/terms-of-service" className="hover:text-[#E0B04B]">{t('footer.termsOfService')}</Link>
+            <LocaleLink to="/privacy-policy" className="hover:text-[#E0B04B]">{t('footer.privacyPolicy')}</LocaleLink>
+            <LocaleLink to="/terms-of-service" className="hover:text-[#E0B04B]">{t('footer.termsOfService')}</LocaleLink>
           </div>
         </div>
       </div>

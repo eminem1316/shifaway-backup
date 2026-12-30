@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import LocaleLink from '../components/LocaleLink'
 import { Award, ChevronRight, FileText, Plane, Stethoscope, Hotel, HeartPulse, Home } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
@@ -63,7 +63,9 @@ export default function Process() {
                 <div className="lg:w-1/2">
                   <img
                     src={step.img}
-                    alt={t(`process.steps.${step.key}.title`)}
+                    alt={`${t(`process.steps.${step.key}.title`)} step in the Shifaway medical travel process`}
+                    loading="lazy"
+                    decoding="async"
                     className="rounded-2xl shadow-lg w-full h-72 object-cover"
                     onError={(e) => { (e.target as HTMLImageElement).src = `https://placehold.co/600x400/071B4A/E0B04B/png?text=${encodeURIComponent(t(`process.steps.${step.key}.title`))}` }}
                   />
@@ -94,9 +96,9 @@ export default function Process() {
 
       {/* CTA */}
       <section className="py-16 bg-[#071B4A] text-center">
-        <Link to="/contact" className="inline-flex items-center gap-2 bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors">
+        <LocaleLink to="/contact" className="inline-flex items-center gap-2 bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors">
           {t('common.startYourJourney')} <ChevronRight size={16} className="rtl:rotate-180" />
-        </Link>
+        </LocaleLink>
       </section>
     </div>
   )

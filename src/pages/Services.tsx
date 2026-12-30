@@ -1,8 +1,10 @@
-import { Link, useParams } from 'react-router-dom'
+import { useParams } from 'react-router-dom'
+import LocaleLink from '../components/LocaleLink'
 import { Star, Heart, Stethoscope, Shield, Plane, Car, Hotel, FileCheck, Languages, MapPin, ChevronRight, Clock, Award, Eye } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { CareDetailPage } from '../components/DetailPages'
-import { liveDetails } from '../data/liveDetails'
+import { getLiveDetails } from '../data/getLiveDetails'
+import { useLocale } from '../i18n/useLocale'
 
 const highlights = [
   { icon: Star, key: 'fiveStar' },
@@ -59,7 +61,9 @@ const shifawayStandard = [
 export default function Services() {
   const { t } = useTranslation()
   const { slug } = useParams()
-  const detail = slug ? liveDetails.serviceDetails[slug as keyof typeof liveDetails.serviceDetails] : undefined
+  const lang = useLocale()
+  const details = getLiveDetails(lang)
+  const detail = slug ? details.serviceDetails[slug as keyof typeof details.serviceDetails] : undefined
 
   if (detail) {
     return (
@@ -105,11 +109,13 @@ export default function Services() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((s) => (
-              <Link key={s.key} to={s.path} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-[#D6D6D6]/50">
+              <LocaleLink key={s.key} to={s.path} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all group border border-[#D6D6D6]/50">
                 <div className="h-52 overflow-hidden">
                   <img
                     src={s.img}
-                    alt={t(`services.items.${s.key}.title`)}
+                    alt={`${t(`services.items.${s.key}.title`)} support for medical travellers in Bengaluru`}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     onError={(e) => { (e.target as HTMLImageElement).src = `https://placehold.co/600x400/071B4A/E0B04B/png?text=${encodeURIComponent(t(`services.items.${s.key}.title`))}` }}
                   />
@@ -124,7 +130,7 @@ export default function Services() {
                     {t('common.learnMore')} <ChevronRight size={14} className="rtl:rotate-180" />
                   </span>
                 </div>
-              </Link>
+              </LocaleLink>
             ))}
           </div>
         </div>
@@ -137,7 +143,9 @@ export default function Services() {
             <div className="relative">
               <img
                 src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=600&h=500&fit=crop"
-                alt="Shifaway Standard of care"
+                alt="Care coordination setting representing the Shifaway standard of support"
+                loading="lazy"
+                decoding="async"
                 className="rounded-2xl shadow-xl w-full object-cover h-96"
                 onError={(e) => { (e.target as HTMLImageElement).src = 'https://placehold.co/600x500/071B4A/E0B04B/png?text=Shifaway+Standard' }}
               />
@@ -171,9 +179,9 @@ export default function Services() {
 
       {/* CTA */}
       <section className="py-16 bg-[#071B4A] text-center">
-        <Link to="/contact" className="inline-flex items-center gap-2 bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors">
+        <LocaleLink to="/contact" className="inline-flex items-center gap-2 bg-[#E0B04B] text-[#06122F] px-8 py-3 rounded font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors">
           {t('common.estimateYourCost')} <ChevronRight size={16} className="rtl:rotate-180" />
-        </Link>
+        </LocaleLink>
       </section>
     </div>
   )

@@ -237,7 +237,7 @@ export default function Contact() {
                   type="submit"
                   className="w-full bg-[#E0B04B] text-[#06122F] py-3 rounded-lg font-bold text-sm tracking-wider uppercase hover:bg-[#C9972E] transition-colors flex items-center justify-center gap-2"
                 >
-                  {t('contact.connectWithUs')} <Send size={16} />
+                  {t('contact.sendMessage')} <Send size={16} />
                 </button>
 
                 <a
